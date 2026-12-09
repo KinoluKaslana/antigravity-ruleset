@@ -11,6 +11,10 @@ aicode.googleapis.com
 +.aicode.googleapis.com
 businessaicode.googleapis.com
 clientaicode.googleapis.com
-jetski-webchannel.googleapis.com
+# Optional side channel: observed in agy logs as [RemoteControl]
+# remote-control-proxy-server-url; "jetski" is the internal codename of the
+# Antigravity/Codeium agent stack. Not the model inference API, not in geosite.
+# Keep only if you want the remote-control channel routed with Antigravity.
+# jetski-webchannel.googleapis.com
 generativelanguage.googleapis.com
 +.generativelanguage.googleapis.com
