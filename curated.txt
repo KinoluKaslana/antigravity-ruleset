@@ -1,0 +1,16 @@
+# Domains that are not (yet) covered by MetaCubeX geosite.
+antigravity.google
++.antigravity.google
+antigravity.googleapis.com
+antigravity-pa.googleapis.com
+antigravity-unleash.goog
++.antigravity-unleash.goog
+cloudcode-pa.googleapis.com
+daily-cloudcode-pa.googleapis.com
+aicode.googleapis.com
++.aicode.googleapis.com
+businessaicode.googleapis.com
+clientaicode.googleapis.com
+jetski-webchannel.googleapis.com
+generativelanguage.googleapis.com
++.generativelanguage.googleapis.com
